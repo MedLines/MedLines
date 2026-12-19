@@ -22,5 +22,7 @@ I look for UI and product problems in open-source apps, show them with before an
 | OpenPanel | Project search, card chart and a visible focus ring | [Openpanel-dev/openpanel#724](https://github.com/Openpanel-dev/openpanel/pull/724) |
 | HeyForm | Name fields stack on phones, show-password button gets a name | [heyform/heyform#475](https://github.com/heyform/heyform/pull/475) |
 | OpenStatus | Registry block matches the status page, chevron removed on request | [openstatusHQ/openstatus#3294](https://github.com/openstatusHQ/openstatus/pull/3294) |
+| Magic UI | Preview tab label lines up with the page edge on phones | [magicuidesign/magicui#1134](https://github.com/magicuidesign/magicui/pull/1134) |
+| Magic UI | Bigger phone menu target and a named Copy Page menu | [magicuidesign/magicui#1135](https://github.com/magicuidesign/magicui/pull/1135) |
 
-7 merged so far, with 12 more open or proposed.
+9 merged so far, with 12 more open or proposed.
