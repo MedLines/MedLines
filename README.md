@@ -24,8 +24,9 @@ I look for UI and product problems in open-source apps, show them with before an
 | HeyForm | Name fields stack on phones, show-password button gets a name | [heyform/heyform#475](https://github.com/heyform/heyform/pull/475) |
 | React Email | Names for the icon-only buttons in the top bar | [resend/react-email#4002](https://github.com/resend/react-email/pull/4002) |
 | React Email | Welcome screen points to the email list when emails exist | [resend/react-email#4003](https://github.com/resend/react-email/pull/4003) |
+| AnythingLLM | Fix Arabic text that says the wrong thing | [Mintplex-Labs/anything-llm#7882](https://github.com/Mintplex-Labs/anything-llm/pull/7882) |
 | OpenStatus | Registry block matches the status page, chevron removed on request | [openstatusHQ/openstatus#3294](https://github.com/openstatusHQ/openstatus/pull/3294) |
 | Magic UI | Preview tab label lines up with the page edge on phones | [magicuidesign/magicui#1134](https://github.com/magicuidesign/magicui/pull/1134) |
 | Magic UI | Bigger phone menu target and a named Copy Page menu | [magicuidesign/magicui#1135](https://github.com/magicuidesign/magicui/pull/1135) |
 
-12 merged so far, with 15 more open or proposed.
+13 merged so far, with 17 more open or proposed.
